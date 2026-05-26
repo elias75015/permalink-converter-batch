@@ -1,0 +1,139 @@
+/* style.css */
+
+body {
+
+    margin: 0;
+
+    padding: 40px;
+
+    background: #f5f5f5;
+
+    font-family: Arial, sans-serif;
+}
+
+.container {
+
+    max-width: 900px;
+
+    margin: auto;
+
+    background: white;
+
+    padding: 30px;
+
+    border-radius: 12px;
+
+    box-shadow: 0 2px 12px rgba(0,0,0,0.1);
+}
+
+h1 {
+
+    margin-top: 0;
+}
+
+.intro {
+
+    color: #555;
+
+    margin-bottom: 30px;
+}
+
+.block {
+
+    margin-bottom: 25px;
+}
+
+label {
+
+    display: block;
+
+    margin-bottom: 10px;
+
+    font-weight: bold;
+}
+
+.radio-group {
+
+    display: flex;
+
+    gap: 20px;
+
+    flex-wrap: wrap;
+}
+
+.radio-option {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 8px;
+
+    font-weight: normal;
+}
+
+textarea {
+
+    width: 100%;
+
+    min-height: 180px;
+
+    resize: vertical;
+
+    padding: 12px;
+
+    border-radius: 6px;
+
+    border: 1px solid #ccc;
+
+    box-sizing: border-box;
+}
+
+button {
+
+    border: none;
+
+    background: #0057b8;
+
+    color: white;
+
+    padding: 14px 22px;
+
+    border-radius: 6px;
+
+    cursor: pointer;
+
+    font-size: 15px;
+}
+
+button:hover {
+
+    background: #004899;
+}
+
+button:disabled {
+
+    opacity: 0.6;
+
+    cursor: not-allowed;
+}
+
+.hidden {
+
+    display: none;
+}
+
+#status {
+
+    margin-top: 25px;
+}
+
+.error {
+
+    color: red;
+}
+
+.success {
+
+    color: green;
+}
